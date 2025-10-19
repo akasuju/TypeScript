@@ -30,3 +30,4 @@ signcontract({
   email: "sujan@gmail.com",
   creditscore: 820,
 });
+console.log("hello");
